@@ -9,6 +9,9 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
+  "engines": {
+    "node": ">=20.0.0"       
+  },
   "dependencies": {
     "highlight.js": "^11.11.1",
     "react": "^19.1.1",
