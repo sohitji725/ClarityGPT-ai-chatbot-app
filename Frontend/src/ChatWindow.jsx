@@ -27,7 +27,7 @@ function ChatWindow() {
       }),
     };
     try {
-      const response = await fetch("http://localhost:8080/api/chat", options); // Add options to fetch
+const response = await fetch(`${API_BASE_URL}/api/chat`, options);
       // if (!response.ok) {
       //   throw new Error("Network response was not ok");
       // }
