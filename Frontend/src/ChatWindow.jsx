@@ -4,6 +4,8 @@ import { useContext, useEffect } from "react";
 import { useState } from "react";
 import { MyContext } from "./MyContext.jsx";
 import { ScaleLoader } from "react-spinners";
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL; 
+
 function ChatWindow() {
   const { prompt, setPrompt, reply, setReply, currThreadId, setCurrThreadId,prevChats, setPrevChats } =
     useContext(MyContext);
