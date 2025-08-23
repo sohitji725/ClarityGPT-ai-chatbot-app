@@ -9,7 +9,7 @@ const port = 8080;
 
 app.use(express.json());
 app.use(cors());app.use(cors({
-  origin: process.env.FRONTEND_URL,
+  origin: "https://claritygpt-ai-chatbot-app-production-fdc3.up.railway.app",
   credentials: true
 }));
 
