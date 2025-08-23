@@ -2,10 +2,15 @@ import "./App.css";
 import Sidebar from "./Sidebar.jsx";
 import ChatWindow from "./ChatWindow.jsx";
 import { MyContext } from "./MyContext.jsx";
-import { use, useState } from "react";
+import { useEffect, useState } from "react";
 import {v1 as uuidv1} from "uuid";
 
-function App() {
+
+  function App() {
+  useEffect(() => {
+    fetch("https://claritygpt-ai-chatbot-app-server.onrender.com")
+      
+  }, []);
   // values you want to share globally
   const [prompt, setPrompt] = useState("");
   const [reply, setReply] = useState(null);
