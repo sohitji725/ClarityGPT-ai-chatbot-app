@@ -57,7 +57,7 @@ useEffect(()=>{
     <div className="chatWindow">
       <div className="navbar">
         <span>
-          ClarityGPT <i className="fa-solid fa-angle-down"></i>{" "}
+          SigmaGPT <i className="fa-solid fa-angle-down"></i>{" "}
         </span>
         <div className="userIconDiv" onClick={()=>setisOpen(!isOpen)} >
           <span className="userIcon">
